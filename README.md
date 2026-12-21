@@ -28,6 +28,7 @@ Aplicação móvel de gestão de notas pessoais desenvolvida em Flutter, com aut
 **Número de Aluno:** a22405227
 **Disciplina:** Sistemas Móveis Empresariais
 
+
 ---
 
 ## Funcionalidades Implementadas
@@ -51,6 +52,11 @@ Aplicação móvel de gestão de notas pessoais desenvolvida em Flutter, com aut
     * Consumo da API pública **DummyJSON Quotes** (3 endpoints: citação aleatória, listagem de citações e consulta por ID).
     * Cartão de *Inspiração do Dia* com cache local (`SharedPreferences`) para suporte offline.
     * Ecrã *Explorar Citações* com pesquisa e opção de guardar qualquer citação como nota.
+---
+
+## Demonstração
+
+* **Vídeo de Demonstração:** [Ver vídeo aqui](https://youtu.be/xg_v5wIE2X8)
 
 ---
 
